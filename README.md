@@ -16,6 +16,8 @@ robots.txt, sitemap.xml     — базовое SEO
 .htaccess                   — сжатие, кэширование, security-заголовки, 404 (Apache)
 .gitignore, .gitattributes  — git: LF для текстов, секреты/логи/vendor не коммитятся
 serve.ps1                   — локальный сервер для предпросмотра (PowerShell)
+publish-pages.ps1           — публикация статики на GitHub Pages (ветка gh-pages)
+.nojekyll                   — отключает обработку Jekyll на GitHub Pages
 assets/
   css/bootstrap.min.css     — Bootstrap 5.3.9
   css/style.css             — фирменные стили и адаптив
@@ -52,6 +54,17 @@ PHP/Node на машине не обязательны.
 - Не попадают в git: `backend/config.php` (почта/SMTP-пароли), `backend/logs/*` (кроме `.htaccess`), `backend/vendor/`, временные файлы и логи. Шаблон настроек `backend/config.example.php` — в репозитории.
 - Текстовые файлы хранятся с LF (`.gitattributes`), бинарные (шрифты, изображения) — без преобразований.
 - Архив на `E:` — страховка от потери рабочей папки на `W:`, но не замена внешнему бэкапу. Перед публикацией на хостинге проверьте, что `backend/config.php` не добавлен принудительно (`git add -f`).
+
+## GitHub Pages
+
+- Демо-версия: https://willymartin.github.io/tavr-site/ (репозиторий `https://github.com/WillyMartin/tavr-site`, источник Pages — ветка `gh-pages`, корень `/`).
+- В `gh-pages` попадает только статика: `index.html`, `policy.html`, `404.html`, `.nojekyll`, `assets/`. `backend/`, `README.md`, скрипты, `.htaccess` и служебные файлы не публикуются.
+- Обновить демо после правок в `main`: закоммитить изменения в `main` и выполнить в папке проекта:
+  ```powershell
+  powershell -ExecutionPolicy Bypass -File publish-pages.ps1
+  ```
+  Скрипт собирает статику из рабочей копии, создаёт ветку `gh-pages` и отправляет её в `github` (force-push). Страница пересобирается на GitHub автоматически.
+- На GitHub Pages нет PHP: форма заявки в демо не отправляется (будет ошибка отправки). Полноценно форма работает только на хостинге с PHP (`backend/send.php`).
 
 ## Деплой на хостинг
 
