@@ -43,12 +43,15 @@ PHP/Node на машине не обязательны.
 
 ## Git
 
-- Репозиторий локальный, ветка `main`. `origin` — bare-репозиторий центрального архива `E:\GitRepos\TestTavr.git` (диск `E:`, отдельно от рабочей папки на `W:`).
-- После коммитов изменения отправляются в архив командой `git push`. Восстановить проект из архива: `git clone E:\GitRepos\TestTavr.git`.
+- Ветка `main`. Два удалённых репозитория:
+  - `github` — `https://github.com/WillyMartin/tavr-site.git` (публичный). Ветка `main` отслеживает `github/main`, поэтому `git push` отправляет изменения на GitHub.
+  - `origin` — локальный bare-архив `E:\GitRepos\TestTavr.git` (диск `E:`, отдельно от рабочей папки на `W:`). Обновляется командой `git push origin main`.
+- Чтобы обновить оба: `git push`, затем `git push origin main`. Восстановить проект: `git clone https://github.com/WillyMartin/tavr-site.git` или `git clone E:\GitRepos\TestTavr.git`.
+- Коммиты подписываются GitHub noreply-адресом `13275747+WillyMartin@users.noreply.github.com` (задан в локальном `user.email`) — личный email в публичную историю не попадает.
 - Новый проект подключается к архиву командой `E:\LocalGit\connect-archive.cmd "путь\к\проекту"` (создаёт `E:\GitRepos\<имя>.git`, добавляет `origin` и отправляет все ветки и теги). Вручную: `git init -b main` → коммит → `git remote add origin <url>` → `git push -u origin main`.
 - Не попадают в git: `backend/config.php` (почта/SMTP-пароли), `backend/logs/*` (кроме `.htaccess`), `backend/vendor/`, временные файлы и логи. Шаблон настроек `backend/config.example.php` — в репозитории.
 - Текстовые файлы хранятся с LF (`.gitattributes`), бинарные (шрифты, изображения) — без преобразований.
-- Архив на `E:` — страховка от потери рабочей папки на `W:`, но не замена внешнему бэкапу: при желании можно добавить второй remote (GitHub/GitLab/сервер). Перед публикацией на хостинге проверьте, что `backend/config.php` не добавлен принудительно (`git add -f`).
+- Архив на `E:` — страховка от потери рабочей папки на `W:`, но не замена внешнему бэкапу. Перед публикацией на хостинге проверьте, что `backend/config.php` не добавлен принудительно (`git add -f`).
 
 ## Деплой на хостинг
 
