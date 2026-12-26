@@ -58,7 +58,7 @@ PHP/Node на машине не обязательны.
 ## GitHub Pages
 
 - Демо-версия: https://willymartin.github.io/tavr-site/ (репозиторий `https://github.com/WillyMartin/tavr-site`, источник Pages — ветка `gh-pages`, корень `/`).
-- В `gh-pages` попадает только статика: `index.html`, `policy.html`, `404.html`, `.nojekyll`, `assets/`. `backend/`, `README.md`, скрипты, `.htaccess` и служебные файлы не публикуются.
+- В `gh-pages` попадает только статика: `index.html`, `policy.html`, `404.html`, `.nojekyll`, `assets/`. `backend/`, `README.md`, скрипты, `.htaccess` и служебные файлы не публикуются. В `404.html` скрипт заменяет корневые ссылки `/assets/...` на `/tavr-site/assets/...`, чтобы страница 404 работала в подпапке проекта (для своего домена в корне: `-BasePath ''`).
 - Обновить демо после правок в `main`: закоммитить изменения в `main` и выполнить в папке проекта:
   ```powershell
   powershell -ExecutionPolicy Bypass -File publish-pages.ps1

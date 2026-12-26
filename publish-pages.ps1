@@ -1,6 +1,7 @@
 param(
     [string]$Remote = 'github',
-    [string]$PagesBranch = 'gh-pages'
+    [string]$PagesBranch = 'gh-pages',
+    [string]$BasePath = '/tavr-site'
 )
 
 # Builds a static-only GitHub Pages branch from the working tree and pushes it.
@@ -8,6 +9,7 @@ param(
 # Not published: backend/, README.md, .htaccess, service scripts, source docs.
 # Usage (from the project folder): powershell -ExecutionPolicy Bypass -File publish-pages.ps1
 # Public URL: https://willymartin.github.io/tavr-site/
+# For a custom domain at the root pass -BasePath '' (keeps 404 links at /assets/...).
 
 $ErrorActionPreference = 'Stop'
 
@@ -44,6 +46,18 @@ try {
     New-Item -ItemType Directory -Path $tmp -Force | Out-Null
     foreach ($item in $items) {
         Copy-Item -LiteralPath (Join-Path $root $item) -Destination (Join-Path $tmp $item) -Recurse -Force
+    }
+
+    # 404.html is served from the project subpath on Pages: prefix root-absolute links with /tavr-site.
+    if ($BasePath) {
+        $base = '/' + $BasePath.Trim('/')
+        if ($base -eq '/') { $base = '' }
+        if ($base) {
+            $f404 = Join-Path $tmp '404.html'
+            $html = [IO.File]::ReadAllText($f404, [Text.Encoding]::UTF8)
+            $html = $html.Replace('href="/', 'href="' + $base + '/').Replace('src="/', 'src="' + $base + '/')
+            [IO.File]::WriteAllText($f404, $html, (New-Object Text.UTF8Encoding($false)))
+        }
     }
 
     & $git -C $tmp init -q -b $PagesBranch
