@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="Фото производства — заглушка">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9E6"/>
+      <stop offset="1" stop-color="#FFE58A"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="620" fill="url(#bg)"/>
+  <g opacity=".12" fill="none" stroke="#2F2F2F" stroke-width="3">
+    <circle cx="810" cy="520" r="150"/>
+    <circle cx="810" cy="520" r="200"/>
+    <path d="M0 120 L260 0 M600 620 L900 450"/>
+  </g>
+  <!-- Дым -->
+  <g fill="#FFFDF6" opacity=".9">
+    <circle cx="720" cy="112" r="22"/>
+    <circle cx="748" cy="78" r="28"/>
+    <circle cx="782" cy="46" r="18"/>
+  </g>
+  <!-- Труба -->
+  <rect x="694" y="156" width="54" height="170" fill="#2F2F2F"/>
+  <rect x="684" y="144" width="74" height="18" rx="5" fill="#2F2F2F"/>
+  <!-- Корпус цеха -->
+  <rect x="160" y="300" width="540" height="210" fill="#FFFDF6" stroke="#2F2F2F" stroke-width="6"/>
+  <!-- Крыша -->
+  <polygon points="160,300 250,225 250,300 340,225 340,300 430,225 430,300 520,225 520,300 610,225 610,300 700,225 700,300" fill="#FFD21E" stroke="#2F2F2F" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Окна -->
+  <g fill="#FFE173" stroke="#2F2F2F" stroke-width="5">
+    <rect x="200" y="350" width="82" height="68" rx="4"/>
+    <rect x="312" y="350" width="82" height="68" rx="4"/>
+    <rect x="424" y="350" width="82" height="68" rx="4"/>
+  </g>
+  <g stroke="#2F2F2F" stroke-width="4" opacity=".55">
+    <path d="M241 350 V418 M200 384 H282 M353 350 V418 M312 384 H394 M465 350 V418 M424 384 H506"/>
+  </g>
+  <!-- Дверь -->
+  <rect x="612" y="392" width="66" height="118" rx="4" fill="#2F2F2F"/>
+  <circle cx="628" cy="454" r="5" fill="#FFD21E"/>
+  <!-- Линия земли -->
+  <path d="M90 512 H810" stroke="#2F2F2F" stroke-width="4" opacity=".25" stroke-linecap="round"/>
+  <!-- Снежинка -->
+  <g transform="translate(168 148)">
+    <circle r="46" fill="#FFFDF6" stroke="#2F2F2F" stroke-width="3" opacity=".95"/>
+    <g stroke="#2F2F2F" stroke-width="4" stroke-linecap="round" fill="none">
+      <path d="M0 -26 V26 M-23 -13 L23 13 M-23 13 L23 -13"/>
+      <path d="M0 -26 L-7 -18 M0 -26 L7 -18 M0 26 L-7 18 M0 26 L7 18"/>
+      <path d="M-23 -13 L-23 -4 M-23 -13 L-14 -14 M-23 13 L-23 4 M-23 13 L-14 14"/>
+      <path d="M23 -13 L23 -4 M23 -13 L14 -14 M23 13 L23 4 M23 13 L14 14"/>
+    </g>
+  </g>
+  <!-- Бейдж -->
+  <g transform="translate(24 24)">
+    <rect width="236" height="44" rx="22" fill="#FFFDF6"/>
+    <circle cx="25" cy="22" r="5" fill="#FFB800"/>
+    <text x="42" y="28" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#2F2F2F">Фото цеха — заглушка</text>
+  </g>
+</svg>
