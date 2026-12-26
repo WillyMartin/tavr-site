@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Пельмени — фото продукции (заглушка)">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF7DC"/>
+      <stop offset="1" stop-color="#FFE173"/>
+    </linearGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#7A5C00" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <g opacity=".14" fill="none" stroke="#2F2F2F" stroke-width="3">
+    <circle cx="700" cy="90" r="120"/>
+    <circle cx="700" cy="90" r="160"/>
+    <path d="M0 470 L200 360 M520 520 L800 360"/>
+  </g>
+  <g filter="url(#sh)">
+    <circle cx="400" cy="260" r="172" fill="#FFFDF6"/>
+    <circle cx="400" cy="260" r="138" fill="none" stroke="#EAD8A4" stroke-width="3" stroke-dasharray="3 10"/>
+  </g>
+  <g stroke="#6E8F4E" stroke-width="5" stroke-linecap="round" fill="none" opacity=".85">
+    <path d="M255 130 q30 -24 62 -10 M268 152 q26 -30 58 -28"/>
+  </g>
+  <g transform="translate(400 262) scale(1.28)">
+    <path d="M-78 12 C-78 -46 -40 -76 0 -76 C40 -76 78 -46 78 12 C78 50 44 68 0 68 C-44 68 -78 50 -78 12 Z" fill="#FFE9AE" stroke="#2F2F2F" stroke-width="5.5"/>
+    <path d="M-58 -4 C-34 -40 34 -40 58 -4" fill="none" stroke="#2F2F2F" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M-38 -22 L-28 -8 M-12 -34 L-6 -16 M16 -34 L12 -16 M42 -22 L34 -8" stroke="#2F2F2F" stroke-width="4.5" stroke-linecap="round"/>
+    <ellipse cx="0" cy="28" rx="30" ry="14" fill="#FFF6D8"/>
+  </g>
+  <g transform="translate(24 24)">
+    <rect width="212" height="42" rx="21" fill="#FFFDF6"/>
+    <circle cx="24" cy="21" r="5" fill="#FFB800"/>
+    <text x="40" y="27" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#2F2F2F">Фото — заглушка</text>
+  </g>
+</svg>

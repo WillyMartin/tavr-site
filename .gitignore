@@ -1,0 +1,28 @@
+# Локальная конфигурация с секретами (создаётся из backend/config.example.php)
+backend/config.php
+backend/config.local.php
+
+# Зависимости Composer (ставятся на хостинге / при деплое)
+backend/vendor/
+
+# Журналы заявок и антиспама (каталог с .htaccess остаётся в репозитории)
+backend/logs/*
+!backend/logs/.htaccess
+
+# Временные файлы, логи, дампы
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+_*probe*
+_probe*
+_shot.html
+
+# Системный мусор ОС/редакторов
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.code-workspace

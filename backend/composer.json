@@ -1,0 +1,12 @@
+{
+    "name": "tavricheskie/landing-backend",
+    "description": "Обработчик заявок лендинга «Таврические» (необязательная SMTP-отправка через PHPMailer)",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}

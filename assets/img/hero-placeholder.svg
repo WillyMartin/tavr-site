@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 820" role="img" aria-label="Фото продукции — заглушка">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE680"/>
+      <stop offset="1" stop-color="#FFD21E"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#7A5C00" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="820" rx="44" fill="url(#bg)"/>
+  <g opacity=".16" fill="none" stroke="#2F2F2F" stroke-width="3">
+    <circle cx="875" cy="120" r="130"/>
+    <circle cx="875" cy="120" r="175"/>
+    <circle cx="90" cy="700" r="150"/>
+    <path d="M0 690 L320 520 M0 770 L400 540 M600 820 L1000 600"/>
+  </g>
+  <g filter="url(#shadow)">
+    <circle cx="500" cy="390" r="285" fill="#FFFDF6"/>
+    <circle cx="500" cy="390" r="232" fill="none" stroke="#EAD8A4" stroke-width="4" stroke-dasharray="4 12"/>
+  </g>
+  <g stroke="#6E8F4E" stroke-width="6" stroke-linecap="round" fill="none" opacity=".85">
+    <path d="M300 190 q40 -32 84 -12 M318 222 q34 -40 76 -38"/>
+    <path d="M632 650 q42 -30 86 -10 M716 678 q30 -34 66 -30"/>
+  </g>
+  <!-- Пельмень -->
+  <g transform="translate(500 305) scale(1.12)">
+    <path d="M-78 12 C-78 -46 -40 -76 0 -76 C40 -76 78 -46 78 12 C78 50 44 68 0 68 C-44 68 -78 50 -78 12 Z" fill="#FFE9AE" stroke="#2F2F2F" stroke-width="6"/>
+    <path d="M-58 -4 C-34 -40 34 -40 58 -4" fill="none" stroke="#2F2F2F" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-38 -22 L-28 -8 M-12 -34 L-6 -16 M16 -34 L12 -16 M42 -22 L34 -8" stroke="#2F2F2F" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="0" cy="28" rx="30" ry="14" fill="#FFF6D8"/>
+  </g>
+  <!-- Вареник -->
+  <g transform="translate(335 500) rotate(-10)">
+    <path d="M-92 26 C-78 -42 78 -42 92 26 C64 62 26 72 0 72 C-26 72 -64 62 -92 26 Z" fill="#FFF0C2" stroke="#2F2F2F" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M-92 26 C-78 -42 78 -42 92 26" fill="none" stroke="#2F2F2F" stroke-width="6" stroke-dasharray="10 10" stroke-linecap="round"/>
+    <path d="M-40 32 C-18 16 18 16 40 32" fill="none" stroke="#2F2F2F" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+  </g>
+  <!-- Котлета -->
+  <g transform="translate(665 500) rotate(8)">
+    <ellipse rx="98" ry="64" fill="#E3A85C" stroke="#2F2F2F" stroke-width="6"/>
+    <path d="M-52 -30 L28 30 M-14 -40 L62 18 M26 -40 L78 2" stroke="#2F2F2F" stroke-width="5" opacity=".45" stroke-linecap="round"/>
+    <path d="M-30 24 C-18 34 18 34 30 24" fill="none" stroke="#FFE9AE" stroke-width="5" opacity=".7" stroke-linecap="round"/>
+  </g>
+  <path d="M640 380 q-14 -18 0 -36 q14 -18 0 -36 M672 384 q-14 -18 0 -36 q14 -18 0 -36" fill="none" stroke="#2F2F2F" stroke-width="5" stroke-linecap="round" opacity=".35"/>
+  <!-- Бейдж -->
+  <g transform="translate(40 40)">
+    <rect width="370" height="54" rx="27" fill="#FFFDF6"/>
+    <circle cx="32" cy="27" r="6" fill="#FFB800"/>
+    <text x="50" y="34" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#2F2F2F">Фото продукции — заглушка</text>
+  </g>
+  <!-- Подписи -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#2F2F2F">
+    <rect x="228" y="716" width="172" height="58" rx="29" fill="#FFFDF6"/>
+    <text x="314" y="753" text-anchor="middle">Пельмени</text>
+    <rect x="416" y="716" width="172" height="58" rx="29" fill="#FFFDF6"/>
+    <text x="502" y="753" text-anchor="middle">Вареники</text>
+    <rect x="604" y="716" width="168" height="58" rx="29" fill="#2F2F2F"/>
+    <text x="688" y="753" text-anchor="middle" fill="#FFD21E">Котлеты</text>
+  </g>
+</svg>

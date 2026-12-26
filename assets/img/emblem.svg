@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Эмблема «Таврические»">
+  <defs>
+    <clipPath id="rosette">
+      <circle cx="60" cy="60" r="35"/>
+      <circle cx="60" cy="29" r="26"/>
+      <circle cx="82" cy="38" r="26"/>
+      <circle cx="91" cy="60" r="26"/>
+      <circle cx="82" cy="82" r="26"/>
+      <circle cx="60" cy="91" r="26"/>
+      <circle cx="38" cy="82" r="26"/>
+      <circle cx="29" cy="60" r="26"/>
+      <circle cx="38" cy="38" r="26"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#rosette)">
+    <rect width="120" height="120" fill="#FFD21E"/>
+    <g fill="none" stroke="#FFF2AE" stroke-width="5" stroke-linejoin="round">
+      <path d="M60 2 L108 28 L108 92 L60 118 L12 92 L12 28 Z"/>
+      <path d="M60 20 L94 39 L94 81 L60 100 L26 81 L26 39 Z"/>
+      <path d="M12 28 L108 92 M108 28 L12 92"/>
+    </g>
+    <circle cx="60" cy="60" r="37" fill="#FFD21E"/>
+    <circle cx="60" cy="60" r="37" fill="none" stroke="#FFF2AE" stroke-width="5"/>
+  </g>
+  <text x="60" y="79" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700" fill="#2F2F2F">T</text>
+</svg>

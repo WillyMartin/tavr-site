@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Упаковка СТМ — заглушка">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF7DC"/>
+      <stop offset="1" stop-color="#FFE173"/>
+    </linearGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#7A5C00" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <g opacity=".12" fill="none" stroke="#2F2F2F" stroke-width="3">
+    <circle cx="710" cy="90" r="120"/>
+    <circle cx="710" cy="90" r="165"/>
+    <path d="M0 500 L220 380 M540 560 L800 400"/>
+  </g>
+  <!-- Упаковка -->
+  <g transform="translate(400 285)" filter="url(#sh)">
+    <rect x="-152" y="-178" width="304" height="356" rx="22" fill="#FFD21E" stroke="#2F2F2F" stroke-width="6"/>
+    <!-- Верхний запай -->
+    <path d="M-152 -140 H152" stroke="#2F2F2F" stroke-width="6"/>
+    <g stroke="#2F2F2F" stroke-width="4" opacity=".5">
+      <path d="M-128 -164 H128"/>
+    </g>
+    <!-- Этикетка -->
+    <rect x="-104" y="-74" width="208" height="170" rx="16" fill="#FFFDF6" stroke="#2F2F2F" stroke-width="4" stroke-dasharray="9 8"/>
+    <text x="0" y="-14" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="31" font-weight="700" fill="#2F2F2F">ВАША</text>
+    <text x="0" y="22" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="31" font-weight="700" fill="#2F2F2F">МАРКА</text>
+    <text x="0" y="62" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="4" fill="#8A6D00">СТМ</text>
+    <!-- Снежинка -->
+    <g transform="translate(0 122)" stroke="#2F2F2F" stroke-width="4.5" stroke-linecap="round" fill="none">
+      <path d="M0 -28 V28 M-24 -14 L24 14 M-24 14 L24 -14"/>
+      <path d="M0 -28 L-7 -20 M0 -28 L7 -20 M0 28 L-7 20 M0 28 L7 20"/>
+      <path d="M-24 -14 L-24 -5 M-24 -14 L-15 -15 M-24 14 L-24 5 M-24 14 L-15 15"/>
+      <path d="M24 -14 L24 -5 M24 -14 L15 -15 M24 14 L24 5 M24 14 L15 15"/>
+    </g>
+    <!-- Нижний запай -->
+    <path d="M-152 140 H152" stroke="#2F2F2F" stroke-width="6"/>
+    <path d="M-128 162 H128" stroke="#2F2F2F" stroke-width="4" opacity=".5"/>
+    <!-- Уголок -->
+    <circle cx="118" cy="-150" r="10" fill="#2F2F2F"/>
+  </g>
+  <!-- Бейдж -->
+  <g transform="translate(24 24)">
+    <rect width="366" height="42" rx="21" fill="#FFFDF6"/>
+    <circle cx="24" cy="21" r="5" fill="#FFB800"/>
+    <text x="40" y="27" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#2F2F2F">Место под фото упаковки — заглушка</text>
+  </g>
+</svg>

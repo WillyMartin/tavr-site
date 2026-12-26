@@ -1,0 +1,20 @@
+# Текстовые файлы — LF в репозитории и рабочей копии (единый формат для Apache/PHP на хостинге)
+* text=auto eol=lf
+
+# Бинарные файлы — без преобразований и текстовых диффов
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.pdf binary
+*.zip binary
+
+# Сгенерированные/сторонние минифицированные библиотеки — не раздувают диффы
+assets/css/bootstrap.min.css -diff
+assets/js/bootstrap.bundle.min.js -diff
