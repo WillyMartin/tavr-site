@@ -14,6 +14,7 @@ policy.html                 — политика конфиденциально�
 404.html                    — страница ошибки
 robots.txt, sitemap.xml     — базовое SEO
 .htaccess                   — сжатие, кэширование, security-заголовки, 404 (Apache)
+.gitignore, .gitattributes  — git: LF для текстов, секреты/логи/vendor не коммитятся
 serve.ps1                   — локальный сервер для предпросмотра (PowerShell)
 assets/
   css/bootstrap.min.css     — Bootstrap 5.3.9
@@ -39,6 +40,13 @@ PHP/Node на машине не обязательны.
    powershell -ExecutionPolicy Bypass -File serve.ps1 -MockApi
    ```
    Откройте `http://localhost:8080/`. Ключ `-MockApi` имитирует успешный ответ `/backend/send.php`, чтобы проверить форму в браузере; данные заявки выводятся в консоль сервера.
+
+## Git
+
+- Репозиторий локальный, ветка `main`, один начальный коммит.
+- Не попадают в git: `backend/config.php` (почта/SMTP-пароли), `backend/logs/*` (кроме `.htaccess`), `backend/vendor/`, временные файлы и логи. Шаблон настроек `backend/config.example.php` — в репозитории.
+- Текстовые файлы хранятся с LF (`.gitattributes`), бинарные (шрифты, изображения) — без преобразований.
+- Подключение удалённого репозитория (когда решите, куда): `git remote add origin <url>` → `git push -u origin main`. Перед пушем на публичный хостинг проверьте, что `backend/config.php` не добавлен принудительно (`git add -f`).
 
 ## Деплой на хостинг
 
